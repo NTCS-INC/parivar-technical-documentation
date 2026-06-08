@@ -10,6 +10,7 @@ The documentation lives in `docs/`:
 | --- | --- |
 | Overview / index | `docs/intro.md` |
 | Technical Architecture | `docs/architecture.md` |
+| Module Reference | `docs/modules.md` |
 | Data Model & Schema | `docs/data-model.md` |
 | Clinical Reporting | `docs/clinical-reporting.md` |
 | Account Lifecycle | `docs/account-lifecycle.md` |

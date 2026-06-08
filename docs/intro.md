@@ -27,10 +27,11 @@ Anything not named follows current industry best practice (observability via Ope
 
 | # | File | Read it for | Authoritative for |
 | --- | --- | --- | --- |
-| 1 | **`architecture`** | The hub. Stack mapping (Supabase → NestJS), the 17-module map, cross-cutting infra (auth, RBAC, errors, pagination, realtime, storage, caching), the full endpoint reference, integrations, jobs, and the web + mobile client map. | Module/API surface, auth & authorization model, integration list |
-| 2 | **`data-model`** | The real Postgres schema: 41 tables grouped by domain, every enum, FK, unique constraint, and indexing/perf advice. | **Schema, enums, constraints** (reconstructed from live-DB exports + ERD) |
-| 3 | **`clinical-reporting`** | The nurse reporting workflow: four form types, full field specs, validation ranges, drafts, 24h edit window, `assessment_versions`, approval loop. | **Reporting/assessment behaviour** |
-| 4 | **`account-lifecycle`** | Deactivation, reactivation (3/7-day + 15-day rules), session revocation, and FK-ordered purge — re-architected for NestJS. | **Account lifecycle behaviour** |
+| 1 | **`architecture`** | The hub. Stack mapping (Supabase → NestJS), the 17-module map, cross-cutting infra (auth, RBAC, errors, pagination, realtime, storage, caching), integrations, jobs, and the web + mobile client map. | Auth & authorization model, integration list, overall design |
+| 2 | **`modules`** | The full module-by-module endpoint reference: all 17 NestJS modules, every endpoint with its original Supabase call, suggested NestJS route, guards, request/response fields, side effects, and errors. | **Module / API surface** |
+| 3 | **`data-model`** | The real Postgres schema: 41 tables grouped by domain, every enum, FK, unique constraint, and indexing/perf advice. | **Schema, enums, constraints** (reconstructed from live-DB exports + ERD) |
+| 4 | **`clinical-reporting`** | The nurse reporting workflow: four form types, full field specs, validation ranges, drafts, 24h edit window, `assessment_versions`, approval loop. | **Reporting/assessment behaviour** |
+| 5 | **`account-lifecycle`** | Deactivation, reactivation (3/7-day + 15-day rules), session revocation, and FK-ordered purge — re-architected for NestJS. | **Account lifecycle behaviour** |
 
 ## Source-of-truth rule
 

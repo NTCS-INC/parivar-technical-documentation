@@ -5,6 +5,7 @@ const sidebars = {
   docsSidebar: [
     'intro',
     'architecture',
+    'modules',
     'data-model',
     'clinical-reporting',
     'account-lifecycle',
