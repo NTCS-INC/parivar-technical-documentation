@@ -1,0 +1,42 @@
+/**
+ * Parivar docs theme overrides. Infima variables: https://infima.dev/
+ */
+:root {
+  --ifm-color-primary: #2e7d63;
+  --ifm-color-primary-dark: #297059;
+  --ifm-color-primary-darker: #266a54;
+  --ifm-color-primary-darkest: #1f5745;
+  --ifm-color-primary-light: #33896d;
+  --ifm-color-primary-lighter: #368f72;
+  --ifm-color-primary-lightest: #3da37f;
+  --ifm-code-font-size: 90%;
+  --ifm-font-size-base: 16px;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #54d0ab;
+  --ifm-color-primary-dark: #3ec79e;
+  --ifm-color-primary-darker: #34c096;
+  --ifm-color-primary-darkest: #2a9e7c;
+  --ifm-color-primary-light: #6ad6b7;
+  --ifm-color-primary-lighter: #75d9bd;
+  --ifm-color-primary-lightest: #97e2cd;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Wide, readable tables (the docs are table-heavy). */
+.markdown table {
+  display: table;
+  width: 100%;
+}
+
+.markdown table th,
+.markdown table td {
+  vertical-align: top;
+}
+
+/* Roomier content column for the dense reference tables. */
+.theme-doc-markdown {
+  max-width: 100%;
+}
