@@ -7,6 +7,7 @@ const sidebars = {
     'architecture',
     'modules-list',
     'modules',
+    'implemented-api',
     'data-model',
     'clinical-reporting',
     'account-lifecycle',

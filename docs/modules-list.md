@@ -8,6 +8,10 @@ sidebar_position: 3
 
 A one-line directory of the 17 NestJS modules. Each row links to its full endpoint specification in the [Module Reference](./modules.md), and to the tables it owns in the [Data Model](./data-model.md).
 
+:::info Implemented APIs
+This index describes the complete target architecture. For the modules and routes currently registered in the backend, including source-only and internal APIs, see the [Implemented API Reference](./implemented-api.md).
+:::
+
 | # | Module | Responsibility | Primary roles |
 | --- | --- | --- | --- |
 | 1 | [AuthModule](./modules.md#module-1--authmodule) | OTP login, sessions, 2FA, OAuth/identity linking, account deletion/deactivation/reactivation | All |
