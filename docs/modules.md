@@ -10,6 +10,10 @@ Every endpoint from the original system is documented below, grouped by NestJS m
 
 Field tables use **Req** to mean required. Types are kept as in the source (`uuid`, `text`, `timestamptz`, `jsonb`, `float8`, `numeric`, `int`, `enum`).
 
+:::info Target specification vs implemented API
+This page preserves the complete target/migration contract. For routes currently registered in the NestJS backend, use the [Implemented API Reference](./implemented-api.md).
+:::
+
 ---
 
 ## Module 1 — AuthModule
